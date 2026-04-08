@@ -1,0 +1,482 @@
+[
+  {
+    "id": 1,
+    "category": "Governance",
+    "icon": "⚖️",
+    "title_en": "Fully independent anti-corruption commission with prosecutorial powers",
+    "title_np": "स्वतन्त्र भ्रष्टाचार अनुसन्धान आयोग",
+    "status": "progress",
+    "progress": 10,
+    "slug": "fully-independent-anti-corruption-commission-with-prosecutorial-powers"
+  },
+  {
+    "id": 2,
+    "category": "Governance",
+    "icon": "🏛️",
+    "title_en": "Merit-based civil service - end political appointments in bureaucracy",
+    "title_np": "योग्यतामा आधारित निजामती सेवा",
+    "status": "pending",
+    "progress": 0,
+    "slug": "merit-based-civil-service-end-political-appointments-in-bureaucracy"
+  },
+  {
+    "id": 3,
+    "category": "Governance",
+    "icon": "💻",
+    "title_en": "Full e-governance within 24 months",
+    "title_np": "२४ महिनाभित्र पूर्ण इ-गभर्नेन्स",
+    "status": "progress",
+    "progress": 18,
+    "slug": "full-e-governance-within-24-months"
+  },
+  {
+    "id": 4,
+    "category": "Governance",
+    "icon": "🗳️",
+    "title_en": "Electoral reform - proportional system for local elections",
+    "title_np": "निर्वाचन सुधार",
+    "status": "pending",
+    "progress": 0,
+    "slug": "electoral-reform-proportional-system-for-local-elections"
+  },
+  {
+    "id": 5,
+    "category": "Governance",
+    "icon": "📋",
+    "title_en": "Right to Information - mandatory 48-hour government response",
+    "title_np": "सूचनाको हक सुदृढीकरण",
+    "status": "pending",
+    "progress": 0,
+    "slug": "right-to-information-mandatory-48-hour-government-response"
+  },
+  {
+    "id": 6,
+    "category": "Economy",
+    "icon": "📈",
+    "title_en": "8% annual GDP growth - attract $5B FDI in 5 years",
+    "title_np": "वार्षिक ८% जिडिपी वृद्धि",
+    "status": "pending",
+    "progress": 0,
+    "slug": "8-annual-gdp-growth-attract-5b-fdi-in-5-years"
+  },
+  {
+    "id": 7,
+    "category": "Economy",
+    "icon": "🏭",
+    "title_en": "Special Economic Zones in all 7 provinces",
+    "title_np": "सातै प्रदेशमा SEZ",
+    "status": "pending",
+    "progress": 0,
+    "slug": "special-economic-zones-in-all-7-provinces"
+  },
+  {
+    "id": 8,
+    "category": "Economy",
+    "icon": "💰",
+    "title_en": "500,000 domestic jobs annually - reduce remittance dependency",
+    "title_np": "वार्षिक ५ लाख रोजगार",
+    "status": "pending",
+    "progress": 0,
+    "slug": "500-000-domestic-jobs-annually-reduce-remittance-dependency"
+  },
+  {
+    "id": 9,
+    "category": "Economy",
+    "icon": "🌿",
+    "title_en": "Green economy transition - carbon neutral by 2045",
+    "title_np": "हरित अर्थतन्त्र",
+    "status": "pending",
+    "progress": 0,
+    "slug": "green-economy-transition-carbon-neutral-by-2045"
+  },
+  {
+    "id": 10,
+    "category": "Economy",
+    "icon": "💳",
+    "title_en": "Banking access for every Nepali by 2027",
+    "title_np": "सबैलाई बैंक पहुँच",
+    "status": "pending",
+    "progress": 0,
+    "slug": "banking-access-for-every-nepali-by-2027"
+  },
+  {
+    "id": 11,
+    "category": "Education",
+    "icon": "📚",
+    "title_en": "Free quality education from Grade 1-12 in public schools",
+    "title_np": "निःशुल्क शिक्षा कक्षा १-१२",
+    "status": "pending",
+    "progress": 0,
+    "slug": "free-quality-education-from-grade-1-12-in-public-schools"
+  },
+  {
+    "id": 12,
+    "category": "Education",
+    "icon": "🎓",
+    "title_en": "End political interference in TU and all universities",
+    "title_np": "विश्वविद्यालयमा राजनीतिक हस्तक्षेप अन्त्य",
+    "status": "pending",
+    "progress": 0,
+    "slug": "end-political-interference-in-tu-and-all-universities"
+  },
+  {
+    "id": 13,
+    "category": "Education",
+    "icon": "💡",
+    "title_en": "STEM in 1,000 public schools by 2026",
+    "title_np": "१,००० सरकारी विद्यालयमा STEM",
+    "status": "pending",
+    "progress": 0,
+    "slug": "stem-in-1-000-public-schools-by-2026"
+  },
+  {
+    "id": 14,
+    "category": "Education",
+    "icon": "🌐",
+    "title_en": "Digital literacy for all citizens above 16",
+    "title_np": "डिजिटल साक्षरता",
+    "status": "pending",
+    "progress": 0,
+    "slug": "digital-literacy-for-all-citizens-above-16"
+  },
+  {
+    "id": 15,
+    "category": "Health",
+    "icon": "🏥",
+    "title_en": "Universal health insurance - NRs 500,000 coverage per family",
+    "title_np": "सार्वभौमिक स्वास्थ्य बीमा",
+    "status": "pending",
+    "progress": 0,
+    "slug": "universal-health-insurance-nrs-500-000-coverage-per-family"
+  },
+  {
+    "id": 16,
+    "category": "Health",
+    "icon": "🩺",
+    "title_en": "Doctor in every ward - all 6,700+ wards",
+    "title_np": "हरेक वडामा चिकित्सक",
+    "status": "pending",
+    "progress": 0,
+    "slug": "doctor-in-every-ward-all-6-700-wards"
+  },
+  {
+    "id": 17,
+    "category": "Health",
+    "icon": "💊",
+    "title_en": "Generic medicine availability - end import monopoly",
+    "title_np": "जेनेरिक औषधि उपलब्धता",
+    "status": "pending",
+    "progress": 0,
+    "slug": "generic-medicine-availability-end-import-monopoly"
+  },
+  {
+    "id": 18,
+    "category": "Health",
+    "icon": "🧠",
+    "title_en": "National mental health helpline and treatment centers",
+    "title_np": "मानसिक स्वास्थ्य नीति",
+    "status": "pending",
+    "progress": 0,
+    "slug": "national-mental-health-helpline-and-treatment-centers"
+  },
+  {
+    "id": 19,
+    "category": "Health",
+    "icon": "👶",
+    "title_en": "Free maternal health - zero-cost delivery in public hospitals",
+    "title_np": "निःशुल्क मातृ स्वास्थ्य",
+    "status": "pending",
+    "progress": 0,
+    "slug": "free-maternal-health-zero-cost-delivery-in-public-hospitals"
+  },
+  {
+    "id": 20,
+    "category": "Infrastructure",
+    "icon": "⚡",
+    "title_en": "24-hour electricity supply nationwide within 18 months",
+    "title_np": "१८ महिनाभित्र राष्ट्रव्यापी २४ घन्टे बिजुली",
+    "status": "progress",
+    "progress": 30,
+    "slug": "24-hour-electricity-supply-nationwide-within-18-months"
+  },
+  {
+    "id": 21,
+    "category": "Infrastructure",
+    "icon": "🛣️",
+    "title_en": "Fast-track highway completion - Nijgadh airport priority",
+    "title_np": "द्रुतमार्ग र निजगढ विमानस्थल",
+    "status": "pending",
+    "progress": 0,
+    "slug": "fast-track-highway-completion-nijgadh-airport-priority"
+  },
+  {
+    "id": 22,
+    "category": "Infrastructure",
+    "icon": "🚂",
+    "title_en": "Kathmandu metro rail - begin construction within 2 years",
+    "title_np": "काठमाडौं मेट्रो रेल",
+    "status": "pending",
+    "progress": 0,
+    "slug": "kathmandu-metro-rail-begin-construction-within-2-years"
+  },
+  {
+    "id": 23,
+    "category": "Infrastructure",
+    "icon": "💧",
+    "title_en": "Clean drinking water to every household by 2028",
+    "title_np": "हरेक घरमा खानेपानी २०२८",
+    "status": "pending",
+    "progress": 0,
+    "slug": "clean-drinking-water-to-every-household-by-2028"
+  },
+  {
+    "id": 24,
+    "category": "Infrastructure",
+    "icon": "🌍",
+    "title_en": "100Mbps internet to 80% of population by 2027",
+    "title_np": "इन्टरनेट ८०% जनसंख्यालाई",
+    "status": "pending",
+    "progress": 0,
+    "slug": "100mbps-internet-to-80-of-population-by-2027"
+  },
+  {
+    "id": 25,
+    "category": "Social",
+    "icon": "👩",
+    "title_en": "33% women in all state positions - enforcement",
+    "title_np": "सरकारमा ३३% महिला",
+    "status": "pending",
+    "progress": 0,
+    "slug": "33-women-in-all-state-positions-enforcement"
+  },
+  {
+    "id": 26,
+    "category": "Social",
+    "icon": "♿",
+    "title_en": "Disability-friendly infrastructure in all municipalities",
+    "title_np": "अपाङ्ग-मैत्री पूर्वाधार",
+    "status": "pending",
+    "progress": 0,
+    "slug": "disability-friendly-infrastructure-in-all-municipalities"
+  },
+  {
+    "id": 27,
+    "category": "Social",
+    "icon": "🏠",
+    "title_en": "200,000 affordable homes for low-income families",
+    "title_np": "किफायती आवास",
+    "status": "pending",
+    "progress": 0,
+    "slug": "200-000-affordable-homes-for-low-income-families"
+  },
+  {
+    "id": 28,
+    "category": "Social",
+    "icon": "👴",
+    "title_en": "Social security pension for all citizens above 65",
+    "title_np": "ज्येष्ठ नागरिक पेन्सन",
+    "status": "pending",
+    "progress": 0,
+    "slug": "social-security-pension-for-all-citizens-above-65"
+  },
+  {
+    "id": 29,
+    "category": "Environment",
+    "icon": "🏔️",
+    "title_en": "Himalayan glacier protection - climate adaptation fund",
+    "title_np": "हिमाल संरक्षण",
+    "status": "pending",
+    "progress": 0,
+    "slug": "himalayan-glacier-protection-climate-adaptation-fund"
+  },
+  {
+    "id": 30,
+    "category": "Environment",
+    "icon": "🌳",
+    "title_en": "Increase forest cover to 45% by 2030",
+    "title_np": "२०३० सम्म ४५% वन",
+    "status": "pending",
+    "progress": 0,
+    "slug": "increase-forest-cover-to-45-by-2030"
+  },
+  {
+    "id": 31,
+    "category": "Environment",
+    "icon": "♻️",
+    "title_en": "Ban single-use plastic by 2026",
+    "title_np": "एकल-प्रयोग प्लास्टिक प्रतिबन्ध",
+    "status": "progress",
+    "progress": 22,
+    "slug": "ban-single-use-plastic-by-2026"
+  },
+  {
+    "id": 32,
+    "category": "Environment",
+    "icon": "💧",
+    "title_en": "Bagmati river 5-year cleanup plan",
+    "title_np": "बागमती नदी सफाइ",
+    "status": "progress",
+    "progress": 8,
+    "slug": "bagmati-river-5-year-cleanup-plan"
+  },
+  {
+    "id": 33,
+    "category": "Agriculture",
+    "icon": "🌾",
+    "title_en": "Food self-sufficiency - end rice imports from India",
+    "title_np": "खाद्य आत्मनिर्भरता",
+    "status": "pending",
+    "progress": 0,
+    "slug": "food-self-sufficiency-end-rice-imports-from-india"
+  },
+  {
+    "id": 34,
+    "category": "Agriculture",
+    "icon": "🚜",
+    "title_en": "Agricultural mechanization subsidies",
+    "title_np": "कृषि यान्त्रीकरण",
+    "status": "pending",
+    "progress": 0,
+    "slug": "agricultural-mechanization-subsidies"
+  },
+  {
+    "id": 35,
+    "category": "Agriculture",
+    "icon": "💧",
+    "title_en": "Irrigation to 70% of arable land",
+    "title_np": "७०% कृषि भूमिमा सिँचाइ",
+    "status": "pending",
+    "progress": 0,
+    "slug": "irrigation-to-70-of-arable-land"
+  },
+  {
+    "id": 36,
+    "category": "Foreign Policy",
+    "icon": "🌐",
+    "title_en": "Balanced equidistance from India and China",
+    "title_np": "सन्तुलित विदेश नीति",
+    "status": "pending",
+    "progress": 0,
+    "slug": "balanced-equidistance-from-india-and-china"
+  },
+  {
+    "id": 37,
+    "category": "Foreign Policy",
+    "icon": "🤝",
+    "title_en": "NRN investment policy reform - diaspora engagement",
+    "title_np": "प्रवासी नेपाली संलग्नता",
+    "status": "pending",
+    "progress": 0,
+    "slug": "nrn-investment-policy-reform-diaspora-engagement"
+  },
+  {
+    "id": 38,
+    "category": "Foreign Policy",
+    "icon": "🛫",
+    "title_en": "Open sky policy - expand direct international flights",
+    "title_np": "खुला आकाश नीति",
+    "status": "pending",
+    "progress": 0,
+    "slug": "open-sky-policy-expand-direct-international-flights"
+  },
+  {
+    "id": 39,
+    "category": "Justice",
+    "icon": "⚖️",
+    "title_en": "Supreme Court independence and transparency reform",
+    "title_np": "न्यायिक सुधार",
+    "status": "pending",
+    "progress": 0,
+    "slug": "supreme-court-independence-and-transparency-reform"
+  },
+  {
+    "id": 40,
+    "category": "Justice",
+    "icon": "🚔",
+    "title_en": "Police reform - community policing, zero torture",
+    "title_np": "प्रहरी सुधार",
+    "status": "pending",
+    "progress": 0,
+    "slug": "police-reform-community-policing-zero-torture"
+  },
+  {
+    "id": 41,
+    "category": "Justice",
+    "icon": "📜",
+    "title_en": "Transitional justice - resolve 2006 conflict cases in 2 years",
+    "title_np": "संक्रमणकालीन न्याय",
+    "status": "pending",
+    "progress": 0,
+    "slug": "transitional-justice-resolve-2006-conflict-cases-in-2-years"
+  },
+  {
+    "id": 42,
+    "category": "Justice",
+    "icon": "🏛️",
+    "title_en": "Free legal aid for all who cannot afford a lawyer",
+    "title_np": "सबैलाई निःशुल्क कानुनी सहायता",
+    "status": "pending",
+    "progress": 0,
+    "slug": "free-legal-aid-for-all-who-cannot-afford-a-lawyer"
+  },
+  {
+    "id": 43,
+    "category": "Youth",
+    "icon": "🚀",
+    "title_en": "Youth entrepreneurship fund NRs 50Bn",
+    "title_np": "युवा उद्यमिता कोष",
+    "status": "pending",
+    "progress": 0,
+    "slug": "youth-entrepreneurship-fund-nrs-50bn"
+  },
+  {
+    "id": 44,
+    "category": "Youth",
+    "icon": "🏋️",
+    "title_en": "Youth sports infrastructure - 500 stadiums across Nepal",
+    "title_np": "युवा खेलकुद पूर्वाधार",
+    "status": "pending",
+    "progress": 0,
+    "slug": "youth-sports-infrastructure-500-stadiums-across-nepal"
+  },
+  {
+    "id": 45,
+    "category": "Youth",
+    "icon": "💼",
+    "title_en": "Internship program in all government ministries",
+    "title_np": "सरकारी मन्त्रालयमा इन्टर्नशिप",
+    "status": "pending",
+    "progress": 0,
+    "slug": "internship-program-in-all-government-ministries"
+  },
+  {
+    "id": 46,
+    "category": "Youth",
+    "icon": "🎓",
+    "title_en": "Scholarship for top 10% students in each province",
+    "title_np": "छात्रवृत्ति कार्यक्रम",
+    "status": "pending",
+    "progress": 0,
+    "slug": "scholarship-for-top-10-students-in-each-province"
+  },
+  {
+    "id": 47,
+    "category": "Federal",
+    "icon": "🏗️",
+    "title_en": "Complete provincial infrastructure as mandated by Constitution",
+    "title_np": "प्रदेश पूर्वाधार पूर्णता",
+    "status": "pending",
+    "progress": 0,
+    "slug": "complete-provincial-infrastructure-as-mandated-by-constitution"
+  },
+  {
+    "id": 48,
+    "category": "Federal",
+    "icon": "📊",
+    "title_en": "Annual public audit of all RSP MPs - published online",
+    "title_np": "RSP सांसदको वार्षिक सार्वजनिक लेखापरीक्षण",
+    "status": "pending",
+    "progress": 0,
+    "slug": "annual-public-audit-of-all-rsp-mps-published-online"
+  }
+]

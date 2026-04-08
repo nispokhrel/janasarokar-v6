@@ -1,0 +1,317 @@
+[
+  {
+    "id": 1,
+    "part_number": "Part 1",
+    "title_en": "Preliminary",
+    "title_np": "प्रारम्भिक",
+    "article_range": "1-9",
+    "page": 8,
+    "intro": "Defines Nepal as a nation, establishes the constitution as supreme law, and declares sovereignty vested in the people."
+  },
+  {
+    "id": 2,
+    "part_number": "Part 2",
+    "title_en": "Citizenship",
+    "title_np": "नागरिकता",
+    "article_range": "10-15",
+    "page": 10,
+    "intro": "Defines who is a Nepali citizen, how citizenship is acquired by descent, naturalization, or non-residential status."
+  },
+  {
+    "id": 3,
+    "part_number": "Part 3",
+    "title_en": "Fundamental Rights & Duties",
+    "title_np": "मौलिक हक तथा कर्तव्य",
+    "article_range": "16-48",
+    "page": 13,
+    "intro": "31 fundamental rights guaranteed to every Nepali. Cannot be taken away by any ordinary law. Plus Article 48 civic duties."
+  },
+  {
+    "id": 4,
+    "part_number": "Part 4",
+    "title_en": "Directive Principles & State Policies",
+    "title_np": "राज्यका नीति, निर्देशक सिद्धान्त",
+    "article_range": "49-54",
+    "page": 30,
+    "intro": "Non-justiciable but binding government obligations - economic development, social justice, environmental protection, gender equality goals."
+  },
+  {
+    "id": 5,
+    "part_number": "Part 5",
+    "title_en": "State Structure & Distribution of Power",
+    "title_np": "राज्यको संरचना र शक्ति विभाजन",
+    "article_range": "55-60",
+    "page": 36,
+    "intro": "Nepal's 3-tier federalism: Federal, 7 Provincial, and 753 Local governments with distributed powers per Schedules 5-9."
+  },
+  {
+    "id": 6,
+    "part_number": "Part 6",
+    "title_en": "President & Vice-President",
+    "title_np": "राष्ट्रपति र उपराष्ट्रपति",
+    "article_range": "61-73",
+    "page": 50,
+    "intro": "President is ceremonial head of state elected by Parliament+Provinces. PM leads executive. President & VP must be from different genders or communities."
+  },
+  {
+    "id": 7,
+    "part_number": "Part 7",
+    "title_en": "Federal Executive",
+    "title_np": "संघीय कार्यपालिका",
+    "article_range": "74-82",
+    "page": 54,
+    "intro": "The Council of Ministers (Cabinet) led by the Prime Minister holds executive power. Max 25 ministers. PM must maintain parliamentary confidence."
+  },
+  {
+    "id": 8,
+    "part_number": "Part 8",
+    "title_en": "Federal Legislature",
+    "title_np": "संघीय व्यवस्थापिका",
+    "article_range": "83-107",
+    "page": 59,
+    "intro": "Parliament = House of Representatives (275 seats) + National Assembly (59 seats). HoR is the powerful lower house where governments form and fall."
+  },
+  {
+    "id": 9,
+    "part_number": "Part 9",
+    "title_en": "Federal Legislative Procedures",
+    "title_np": "संघीय विधायिकी कार्यविधि",
+    "article_range": "108-114",
+    "page": 75,
+    "intro": "How laws are made: bill introduction, Money Bill rules, joint sittings, and presidential assent. Ordinance power during parliament recess."
+  },
+  {
+    "id": 10,
+    "part_number": "Part 10",
+    "title_en": "Federal Financial Procedures",
+    "title_np": "संघीय वित्तीय कार्यविधि",
+    "article_range": "115-125",
+    "page": 80,
+    "intro": "Budget, taxes, loans, Consolidated Fund - constitutional rules ensuring Parliament controls public money."
+  },
+  {
+    "id": 11,
+    "part_number": "Part 11",
+    "title_en": "Judiciary",
+    "title_np": "न्यायपालिका",
+    "article_range": "126-154",
+    "page": 85,
+    "intro": "Three-tier court system: Supreme Court, High Courts, District Courts. Supreme Court has constitutional review power and writs jurisdiction."
+  },
+  {
+    "id": 12,
+    "part_number": "Part 12",
+    "title_en": "Attorney General",
+    "title_np": "महान्यायाधिवक्ता",
+    "article_range": "157-159",
+    "page": 104,
+    "intro": "Attorney General is government's chief legal officer - appointed by President on PM recommendation. Makes final decisions on government litigation."
+  },
+  {
+    "id": 13,
+    "part_number": "Part 13",
+    "title_en": "State Executive",
+    "title_np": "प्रदेश कार्यपालिका",
+    "article_range": "160-166",
+    "page": 106,
+    "intro": "Each of 7 provinces has a Chief Minister, Council of Ministers. Provincial governor appointed by President on PM's advice."
+  },
+  {
+    "id": 14,
+    "part_number": "Part 14",
+    "title_en": "State Legislature",
+    "title_np": "प्रदेश व्यवस्थापिका",
+    "article_range": "167-183",
+    "page": 113,
+    "intro": "Each province has a unicameral Provincial Assembly with at least 40 members, elected via same mixed FPTP/PR system as HoR."
+  },
+  {
+    "id": 15,
+    "part_number": "Part 15",
+    "title_en": "State Legislative Procedures",
+    "title_np": "प्रदेश विधायिकी कार्यविधि",
+    "article_range": "184-196",
+    "page": 118,
+    "intro": "How provincial laws are made - similar to federal process but simpler. Chief Minister can be removed by majority in provincial assembly."
+  },
+  {
+    "id": 16,
+    "part_number": "Part 16",
+    "title_en": "State Financial Procedures",
+    "title_np": "प्रदेश वित्तीय कार्यविधि",
+    "article_range": "197-203",
+    "page": 123,
+    "intro": "Provincial budget procedures, consolidated funds, and financial accountability mechanisms mirroring federal provisions."
+  },
+  {
+    "id": 17,
+    "part_number": "Part 17",
+    "title_en": "Local Executive",
+    "title_np": "स्थानीय कार्यपालिका",
+    "article_range": "214-220",
+    "page": 130,
+    "intro": "753 local governments (Gaunpalika and Nagarpalika) have executive powers for daily local services."
+  },
+  {
+    "id": 18,
+    "part_number": "Part 18",
+    "title_en": "Local Legislature",
+    "title_np": "स्थानीय व्यवस्थापिका",
+    "article_range": "221-226",
+    "page": 133,
+    "intro": "Village Assembly and Municipal Assembly are the legislative bodies at local level - pass local bylaws and local budgets."
+  },
+  {
+    "id": 19,
+    "part_number": "Part 19",
+    "title_en": "Local Financial Procedures",
+    "title_np": "स्थानीय वित्तीय कार्यविधि",
+    "article_range": "227-230",
+    "page": 136,
+    "intro": "Local taxes, consolidated funds, and budget procedures for 753 local governments."
+  },
+  {
+    "id": 20,
+    "part_number": "Part 20",
+    "title_en": "Intergovernmental Relations",
+    "title_np": "संघ, प्रदेश र स्थानीय तहबीचको सम्बन्ध",
+    "article_range": "231-234",
+    "page": 139,
+    "intro": "Coordination mechanisms between Federal, Provincial, and Local governments. Inter-State Council and Fiscal Commission mediate disputes."
+  },
+  {
+    "id": 21,
+    "part_number": "Part 21",
+    "title_en": "CIAA - Anti-Corruption Body",
+    "title_np": "अख्तियार दुरुपयोग अनुसन्धान आयोग",
+    "article_range": "237-241",
+    "page": 149,
+    "intro": "The Commission for Investigation of Abuse of Authority (CIAA) investigates and prosecutes corruption by public officials."
+  },
+  {
+    "id": 22,
+    "part_number": "Part 22",
+    "title_en": "Auditor General",
+    "title_np": "महालेखापरीक्षक",
+    "article_range": "240-241",
+    "page": 152,
+    "intro": "Constitutional watchdog auditing all government money - federal, provincial, local. Reports to Parliament annually."
+  },
+  {
+    "id": 23,
+    "part_number": "Part 23",
+    "title_en": "Public Service Commission",
+    "title_np": "लोक सेवा आयोग",
+    "article_range": "242-245",
+    "page": 155,
+    "intro": "Manages federal civil service appointments through competitive exams. Provincial PSCs manage provincial services."
+  },
+  {
+    "id": 24,
+    "part_number": "Part 24",
+    "title_en": "Election Commission",
+    "title_np": "निर्वाचन आयोग",
+    "article_range": "246-251",
+    "page": 158,
+    "intro": "Manages all elections - federal, provincial, local. Registers political parties. Independent constitutional body."
+  },
+  {
+    "id": 25,
+    "part_number": "Part 25",
+    "title_en": "National Human Rights Commission",
+    "title_np": "राष्ट्रिय मानव अधिकार आयोग",
+    "article_range": "252-255",
+    "page": 162,
+    "intro": "Constitutional body investigating human rights violations and making recommendations to government."
+  },
+  {
+    "id": 26,
+    "part_number": "Part 26",
+    "title_en": "Natural Resources & Fiscal Commission",
+    "title_np": "राष्ट्रिय प्राकृतिक स्रोत तथा वित्त आयोग",
+    "article_range": "256-260",
+    "page": 165,
+    "intro": "Recommends distribution of federal revenues to provinces and local governments. Critical for fiscal federalism."
+  },
+  {
+    "id": 27,
+    "part_number": "Part 27",
+    "title_en": "Other Commissions",
+    "title_np": "अन्य आयोग",
+    "article_range": "261-262",
+    "page": 168,
+    "intro": "National Women's Commission, Dalit Commission, Indigenous Nationalities Commission, Madhesi Commission, Tharu Commission, Muslim Commission - each constitutional."
+  },
+  {
+    "id": 28,
+    "part_number": "Part 28",
+    "title_en": "National Security",
+    "title_np": "राष्ट्रिय सुरक्षासम्बन्धी व्यवस्था",
+    "article_range": "263-270",
+    "page": 170,
+    "intro": "National Security Council headed by PM coordinates Nepal Army, Nepal Police, Armed Police Force. No military in politics."
+  },
+  {
+    "id": 29,
+    "part_number": "Part 29",
+    "title_en": "Political Parties",
+    "title_np": "राजनीतिक दलसम्बन्धी व्यवस्था",
+    "article_range": "271-274",
+    "page": 176,
+    "intro": "Party registration, internal democracy requirements, financial transparency, and penalties for unconstitutional parties."
+  },
+  {
+    "id": 30,
+    "part_number": "Part 30",
+    "title_en": "Emergency Powers",
+    "title_np": "संकटकालीन अधिकार",
+    "article_range": "273-277",
+    "page": 179,
+    "intro": "President can declare State of Emergency on PM recommendation. Parliament must ratify within 30 days by 2/3 majority."
+  },
+  {
+    "id": 31,
+    "part_number": "Part 31",
+    "title_en": "Constitutional Amendment",
+    "title_np": "संविधान संशोधन",
+    "article_range": "274",
+    "page": 181,
+    "intro": "Constitutional amendments require 2/3 majority in both HoR and National Assembly. Federal structure changes require provincial approval too."
+  },
+  {
+    "id": 32,
+    "part_number": "Part 32",
+    "title_en": "Miscellaneous",
+    "title_np": "विविध",
+    "article_range": "275-299",
+    "page": 184,
+    "intro": "Constitutional Council, Judicial Council, party requirements, pension rules, and various administrative provisions."
+  },
+  {
+    "id": 33,
+    "part_number": "Part 33",
+    "title_en": "Transitional Provisions",
+    "title_np": "संक्रमणकालीन व्यवस्था",
+    "article_range": "296-306",
+    "page": 198,
+    "intro": "Provisions managing Nepal's transition from the 2007 Interim Constitution to the new federal structure - including treatment of existing laws, employees, and institutions."
+  },
+  {
+    "id": 34,
+    "part_number": "Part 34",
+    "title_en": "Definitions & Interpretation",
+    "title_np": "परिभाषा र व्याख्या",
+    "article_range": "307",
+    "page": 218,
+    "intro": "Legal definitions of key terms used throughout the Constitution - used by courts to interpret constitutional provisions."
+  },
+  {
+    "id": 35,
+    "part_number": "Part 35",
+    "title_en": "Short Title, Commencement & Repeal",
+    "title_np": "संक्षिप्त नाम र प्रारम्भ",
+    "article_range": "308",
+    "page": 220,
+    "intro": "Final articles: formal title, commencement date (Sept 20, 2015 / Ashwin 3, 2072 BS), and repeal of the 2007 Interim Constitution."
+  }
+]
